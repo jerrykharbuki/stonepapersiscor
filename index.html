@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    var ans1="stone";
+    var ans2="paper";
+    var ans3="scicor";
+    var user_score=0;
+   var choice=parseInt(prompt("Enter a 1 if you start first and 2 if i will start first "));
+   for(let i=1;i<=5;i++){ 
+    if(choice===1)
+    {
+        alert("You will start first");
+        let userChoice=prompt("Enter your choice: stone, paper, or scicor");
+    {
+            if(userChoice==="stone")
+            {
+             let computerchoice=Math.floor(Math.random()*3)+1;
+                if(computerchoice===1)
+                {
+                    alert("It's a tie");   
+                } 
+                else if(computerchoice===2)
+                {
+                     alert("Computer chose paper. You lose");
+                }
+                else
+                 {
+                  alert("Computer chose scicor. You win");
+                  user_score++;
+                 }
+            }
+            
+   
+             if (userChoice==="paper")
+             {
+                     let computerchoice=Math.floor(Math.random()*3)+1;
+                    if(computerchoice===1)
+                    {
+                      alert("computer chose stone. You win");
+                      user_score++;
+                    }
+                    else if(computerchoice===2)
+                    {
+                       alert("It's a tie");
+                   }
+                   else
+                    {
+                        alert("computer chose scicor. You lose");
+                     }
+            }
+        }
+             if(userChoice==="scicor")
+             {
+                     let computerchoice=Math.floor(Math.random()*3)+1;
+                    if(computerchoice===1)
+                     {
+                         alert("computer chose stone. You lose");
+                    }
+                    else if(computerchoice===2)
+                    {
+                     alert("computer chose paper. You win");
+                     user_score++;
+                    }
+                    else
+                    {
+                        alert("It's a tie");
+                    }
+     }
+    }
+    console.log("you won only");
+    console.log(user_score);
+}
+</script>
+</html>
